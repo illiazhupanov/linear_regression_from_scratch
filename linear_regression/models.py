@@ -48,6 +48,7 @@ class LinearRegression:
     def predict_normalised(self, normalised_inputs):
         return self.__weight * normalised_inputs + self.__bias
 
+    #only used with un-normalised data
     def predict(self, inputs):
         return self.__recovered_weight * inputs + self.__recovered_bias
 
